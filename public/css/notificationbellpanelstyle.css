@@ -1,0 +1,26 @@
+
+.notification-bell {
+    position: relative;
+    cursor: pointer;
+}
+
+.notification-panel {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.notification-panel p {
+    margin: 5px 0;
+}
+
+.notification-panel a {
+    color: blue;
+    text-decoration: underline;
+}

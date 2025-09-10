@@ -1,0 +1,210 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #dbdde0, #f5f7f8);
+    color: #2c3e50;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-container {
+    max-width: 500px;
+    width: 100%;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in;
+    position: relative;
+    overflow: hidden;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.profile-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(44, 62, 80, 0.1) 0%, transparent 70%);
+    z-index: 0;
+    animation: rotate 10s linear infinite;
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+h2 {
+    margin-top: 0;
+    color: white;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    border-bottom: 3px solid #2c3e50;
+    padding: 15px 20px;
+    position: relative;
+    z-index: 1;
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    border-radius: 10px;
+}
+
+.backto-link {
+    color: #2c3e50;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.backto-link:hover {
+    color: #34495e;
+    text-decoration: underline;
+}
+
+.profile-list {
+    list-style: none;
+    padding: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-list li {
+    margin-bottom: 15px;
+    padding: 15px;
+    background: linear-gradient(135deg, #ffffff, #f9fbfd);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.profile-list li:hover {
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-list li strong {
+    color: #2c3e50;
+    margin-right: 10px;
+}
+
+.form-group {
+    margin-bottom: 25px;
+    position: relative;
+    z-index: 1;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #2c3e50;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 15px;
+    box-sizing: border-box;
+    border: 2px solid #ecf0f1;
+    border-radius: 8px;
+    font-size: 16px;
+    background: #fafafa;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    z-index: 1;
+}
+
+.form-group input:focus {
+    border-color: #2c3e50;
+    box-shadow: 0 0 10px rgba(44, 62, 80, 0.2);
+    outline: none;
+}
+
+.actions {
+    margin-top: 30px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.btn {
+    padding: 12px 25px;
+    margin-right: 15px;
+    border: none;
+    border-radius: 25px;
+    color: white;
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    z-index: 1;
+    letter-spacing: 1px;
+    overflow: hidden;
+}
+
+.btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.btn:hover::after {
+    width: 200px;
+    height: 200px;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #34495e, #2c3e50);
+    box-shadow: 0 5px 15px rgba(44, 62, 80, 0.3);
+}
+
+.btn.secondary {
+    background: linear-gradient(135deg, #7f8c8d, #95a5a6);
+}
+
+.btn.secondary:hover {
+    background: linear-gradient(135deg, #95a5a6, #7f8c8d);
+    box-shadow: 0 5px 15px rgba(127, 140, 141, 0.3);
+}
+
+@media (max-width: 600px) {
+    .profile-container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+.backto-link {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: red;
+    font-weight: bolder;
+}

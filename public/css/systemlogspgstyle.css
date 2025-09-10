@@ -1,0 +1,138 @@
+
+.main-content {
+    flex: 1;
+    width:60%; /* Adjust this percentage as needed */
+    max-width: 700px;
+    padding: 25px;
+    background-color: white;
+    margin: 70px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+ .page-title {
+     font-size: 24px;
+     font-weight: bold;
+     margin-bottom: 20px;
+     color: #333;
+ }
+
+ .filter-controls {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 15px;
+     margin-bottom: 20px;
+     padding: 15px;
+     background-color: #f9f9f9;
+     border-radius: 5px;
+ }
+
+ .date-filter {
+     display: flex;
+     gap: 10px;
+     align-items: center;
+ }
+
+ .date-filter input {
+     padding: 8px;
+     border: 1px solid #ddd;
+     border-radius: 4px;
+ }
+
+ .user-search {
+     flex-grow: 1;
+ }
+
+ .user-search input {
+     width: 100%;
+     padding: 8px;
+     border: 1px solid #ddd;
+     border-radius: 4px;
+ }
+
+ .action-buttons {
+     display: flex;
+     gap: 10px;
+ }
+
+ .action-buttons button {
+     padding: 8px 15px;
+     border: none;
+     border-radius: 4px;
+     cursor: pointer;
+ }
+
+ .search-btn {
+     background-color: #4CAF50;
+     color: white;
+ }
+
+ .reset-btn {
+     background-color: #f44336;
+     color: white;
+ }
+
+ .logs-table {
+     width: 100%;
+     border-collapse: collapse;
+     margin-bottom: 20px;
+ }
+
+ .logs-table th,
+ .logs-table td {
+     border: 1px solid #ddd;
+     padding: 12px;
+     text-align: left;
+ }
+
+ .logs-table th {
+     background-color: #f2f2f2;
+     font-weight: bold;
+ }
+
+ .logs-table tr:nth-child(even) {
+     background-color: #f9f9f9;
+ }
+
+ .pagination {
+     display: flex;
+     justify-content: flex-end;
+     gap: 10px;
+ }
+
+ .pagination a {
+     padding: 8px 15px;
+     background-color: #e7e7e7;
+     color: black;
+     text-decoration: none;
+     border-radius: 4px;
+ }
+
+ .pagination a:hover {
+     background-color: #ddd;
+ }
+
+
+
+ .page-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    background-color: #2c3e50;
+}
+
+.page-title i {
+    margin-right: 10px;
+    color: white;
+}
+
+.headera h1 {
+    color: white;
+    padding: 15px 25px;
+}
+
+.headera {
+    margin-bottom: 20px;
+}

@@ -1,0 +1,170 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    min-height: 100vh;
+}
+
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.5em;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-style: oblique;
+    letter-spacing: 2px;
+  background:#2c3e50;
+    /* -webkit-text-fill-color: transparent; */
+}
+
+
+.back-btn {
+    display: block;
+    text-align: center;
+    margin-bottom: 25px;
+    text-decoration: none;
+    color: #e74c3c;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.back-btn:hover {
+    color: #c0392b;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+    border: 1px solid #ecf0f1;
+    padding: 12px;
+    text-align: left;
+    font-size: 1em;
+}
+
+.form-group, .search-container {
+    display: inline;
+}
+
+.form-group select, input, button {
+    display: inline;
+}
+
+
+
+
+
+.search-input {
+  padding: 8px 32px 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 280px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+select {
+    padding: 8px 32px 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 150px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  margin-right: 30px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+.search-icon {
+  position: absolute;
+  right: 330px;
+  top: 192px;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.search-icon svg {
+  display: block;
+}
+
+
+.form-group {
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+input  {
+padding: 8px 32px 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 150px;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  margin-right: 30px;
+}
+
+
+
+.pagination-bar {
+    box-shadow: 0 0 2px gray;
+    margin-top: 20px;
+    padding: 10px 20px;
+}
+
+.total-entries {
+    display: inline;
+    font-family: 'Times New Roman', Times, serif;
+    color: darkslategray;
+}
+
+.mycont {
+    display: inline;
+    margin-left: 550px;
+}
+
+.previous-btn, .next-btn {
+    width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+    background-color: rgb(237, 236, 234);
+    font-size: large;
+}
+

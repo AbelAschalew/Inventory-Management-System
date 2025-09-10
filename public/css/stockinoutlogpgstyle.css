@@ -1,0 +1,195 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    min-height: 100vh;
+}
+
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.5em;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    font-style: oblique;
+    letter-spacing: 2px;
+  background:#2c3e50;
+    /* -webkit-text-fill-color: transparent; */
+}
+
+
+.back-btn {
+    display: block;
+    text-align: center;
+    margin-bottom: 25px;
+    text-decoration: none;
+    color: #e74c3c;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.back-btn:hover {
+    color: #c0392b;
+}
+
+
+
+
+
+
+
+.date-range, .dropdown, .transaction-type {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.date-range input, .dropdown select {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.transaction-type {
+    display: flex;
+    gap: 15px;
+}
+
+.transaction-type label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+.filter-select {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+ .reset-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.reset-btn {
+    background-color: gray;
+    color: white;
+}
+
+/* Table Styles */
+.log-table-container {
+    overflow-x: auto;
+}
+
+.stock-log-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+.stock-log-table th, .stock-log-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.stock-log-table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+    color: #333;
+}
+
+.stock-log-table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+
+
+/* Table Footer */
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.entries-info {
+    font-size: 14px;
+    color: #666;
+}
+
+.export-actions {
+    display: flex;
+    gap: 10px;
+}
+
+
+
+.back-btn {
+    padding: 8px 16px;
+    background-color: white;
+    color: red;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .filter-controls {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .action-buttons {
+        margin-left: 0;
+        width: 100%;
+        justify-content: flex-end;
+    }
+    
+    .table-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .export-actions {
+        width: 100%;
+        justify-content: flex-start;
+    }
+    
+    .navigation {
+        width: 100%;
+    }
+    
+    .back-btn {
+        width: 100%;
+    }
+}

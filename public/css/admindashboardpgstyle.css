@@ -1,0 +1,109 @@
+
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+    
+}
+
+.main-content {
+    margin-left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+
+.main-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #fff;
+    background-color: #2c3e50;
+    width: 100%;
+    padding: 1rem;
+    border-radius: 20px;
+
+}
+
+.admin_content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.admin_content button{
+    padding: 5px;
+    color: #fff;
+    background-color:#333;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    margin-top: 10px;
+    width: 100px;
+}
+
+.global_summary {
+    background-color: #e66e6e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+.recent-activity {
+    background-color: #6e70e6;
+    padding: 20px 50px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+.quick-actions {
+    background-color: #5ee05e;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+
+
+.profile-card {
+    width: 30%;
+    padding: 20px;
+    border: 1px solid transparent;
+    box-shadow:  10px 10px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+.profile-icon {
+    width: 140px;
+    height: 140px;
+    background-color: #a0a0a0;
+    border-radius: 50%;
+    margin: 0 auto 10px;
+}
+
+.profile-card button {
+    width: 100%;
+    padding: 5px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.welcome-section {
+    flex-grow: 1;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.section {
+    background-color: rgb(179, 76, 161);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
